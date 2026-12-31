@@ -62,5 +62,6 @@ If you use this code or methodology, please cite:
 
 ## Link
 
-Link: https://ieeexplore.ieee.org/abstract/document/11709982/ < br / >
+Link: https://ieeexplore.ieee.org/abstract/document/11709982/
+
 Link: https://www.scopus.com/pages/publications/105054954545?origin=resultslist
