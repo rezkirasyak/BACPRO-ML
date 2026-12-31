@@ -18,10 +18,16 @@ BACPRO-ML combines hybrid biological feature engineering (nucleotide composition
 | Logistic Regression | 0.792 | 0.819 | 0.769 | 0.586 | 0.785 | 0.871 |
 | Random Forest | 0.790 | 0.765 | 0.813 | 0.578 | 0.772 | 0.865 |
 
-## Dataset
+## Data Sources
 
-* Training: `neuralbioinfo/bacterial_promoters` (111,547 promoters + 111,545 non-promoters = 223,092 sequences, 81 bp each).
-* Test: 1,864 independent *E. coli* Sigma70 sequences.
+1. **Bacterial Promoter Sequences (`neuralbioinfo/bacterial_promoters`)**
+   - **Link:** https://huggingface.co/datasets/neuralbioinfo/bacterial_promoters
+   - **Splits:** `train` (~223k sequences), `test_sigma70` (1.86k sequences), `test_multispecies` (22.6k sequences)
+   - **Format:** Parquet / Hugging Face `datasets`
+
+2. **Sigma70 -35 and -10 Box PWMs (RegulonDB v12.0)**
+   - **Database:** https://regulondb.ccg.unam.mx
+   - **Release Note (v12.0.0):** https://regulondb.ccg.unam.mx/releasesNote/date=2023-10-23&version=12.0.0
 
 ## Repository Structure
 
@@ -53,3 +59,6 @@ python src/train.py
 
 If you use this code or methodology, please cite:
 > Rasyak, M. R., & Pardamean, B. (2026). *BACPRO-ML: An Interpretable Machine Learning Model for Bacterial Promoter Prediction Enabling Rapid Antibiotic Resistance Gene Detection.* Bina Nusantara University.
+
+Link: https://ieeexplore.ieee.org/abstract/document/11709982/
+Link: https://www.scopus.com/pages/publications/105054954545?origin=resultslist
