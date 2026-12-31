@@ -60,8 +60,6 @@ python src/train.py
 If you use this code or methodology, please cite:
 > Rasyak, M. R., & Pardamean, B. (2026). *BACPRO-ML: An Interpretable Machine Learning Model for Bacterial Promoter Prediction Enabling Rapid Antibiotic Resistance Gene Detection.* Bina Nusantara University.
 
-## Link
+>https://ieeexplore.ieee.org/abstract/document/11709982/
 
-Link: https://ieeexplore.ieee.org/abstract/document/11709982/
-
-Link: https://www.scopus.com/pages/publications/105054954545?origin=resultslist
+>https://www.scopus.com/pages/publications/105054954545?origin=resultslist> 
